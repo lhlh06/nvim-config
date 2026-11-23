@@ -135,7 +135,8 @@ return {
 						enable = true,
 					},
 					diagnostics = {
-						enable = true,
+						-- Use Clippy/rustc diagnostics to avoid duplicate native diagnostics.
+						enable = false,
 					},
 					imports = {
 						group = { enable = true },
