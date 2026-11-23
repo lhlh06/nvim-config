@@ -4,6 +4,13 @@ return {
 	dependencies = { "nvim-treesitter/nvim-treesitter" },
 	main = "rainbow-delimiters.setup",
 	opts = {
+		-- Exclude green, yellow and aqua: they look too close to green function names.
+		highlight = {
+			"RainbowDelimiterRed",
+			"RainbowDelimiterBlue",
+			"RainbowDelimiterOrange",
+			"RainbowDelimiterViolet",
+		},
 		condition = function(bufnr)
 			-- Keep special buffers and large files out of rainbow highlighting.
 			return vim.bo[bufnr].buftype == ""
