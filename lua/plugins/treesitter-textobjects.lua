@@ -23,6 +23,12 @@ return {
 		map_object("aa", "@parameter.outer", "Around parameter")
 		map_object("ic", "@class.inner", "Inner class")
 		map_object("ac", "@class.outer", "Around class")
+		map_object("iu", "@call.inner", "Call arguments")
+		map_object("au", "@call.outer", "Around call")
+		map_object("iv", "@assignment.rhs", "Assignment value")
+		map_object("av", "@assignment.outer", "Around assignment")
+		map_object("io", "@block.inner", "Inner block")
+		map_object("ao", "@block.outer", "Around block")
 
 		vim.keymap.set("n", "[f", function()
 			move.goto_previous_start("@function.outer", "textobjects")
