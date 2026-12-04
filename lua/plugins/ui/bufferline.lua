@@ -1,7 +1,14 @@
 return {
 	"akinsho/bufferline.nvim",
 	branch = "main",
+	lazy = false,
 	dependencies = { "nvim-tree/nvim-web-devicons" },
+	keys = {
+		{ "<leader>bs", ":BufferLinePick<CR>", desc = "Pick tab" },
+		{ "]b", "<cmd>BufferLineCycleNext<cr>", desc = "Next tab" },
+		{ "[b", "<cmd>BufferLineCyclePrev<cr>", desc = "Previous tab" },
+		{ "<leader>bX", "<cmd>BufferLineCloseOthers<CR>", desc = "Close other tabs" },
+	},
 	-- version = "*",
 	opts = {
 		options = {
