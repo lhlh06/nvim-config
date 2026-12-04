@@ -15,6 +15,14 @@ opt.wrap = false
 -- opt.linebreak = true
 -- opt.breakindent = true
 
+-- folding
+opt.foldenable = true
+opt.foldlevelstart = 99
+opt.foldmethod = "expr"
+opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+opt.foldcolumn = "0"
+opt.fillchars = "eob: ,fold: ,foldopen:,foldsep: ,foldclose:"
+
 -- search settings
 opt.ignorecase = true
 opt.smartcase = true
