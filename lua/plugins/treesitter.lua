@@ -12,7 +12,12 @@ return {
 	config = function()
 		vim.api.nvim_create_autocmd("FileType", {
 			group = vim.api.nvim_create_augroup("UserTreesitter", { clear = true }),
-			callback = function()
+			callback = function(event)
+				-- Use Neovim's built-in syntax for tmux.
+				if event.match == "tmux" then
+					return
+				end
+
 				-- Enable treesitter highlighting and disable regex syntax
 				pcall(vim.treesitter.start)
 				-- Enable treesitter-based indentation
@@ -49,7 +54,6 @@ return {
 			"ini",
 			"make",
 			"python",
-			"tmux",
 			"asm",
 			"haskell",
 			"svelte",
